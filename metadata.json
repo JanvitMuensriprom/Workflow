@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Remix: Workflow Template Manager",
+  "description": "A Windows-compatible web application to manage, store, and preview Workflow Template JSON files alongside their resulting videos.",
+  "requestFramePermissions": []
+}
